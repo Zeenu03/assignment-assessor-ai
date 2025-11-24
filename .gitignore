@@ -49,3 +49,14 @@ desktop.ini
 *.tmp
 *.temp
 .cache/
+
+# Assignment files (report and rubric)
+Assignment_Report.tex
+Assignment_Report.pdf
+Assignment_Report.aux
+Assignment_Report.fdb_latexmk
+Assignment_Report.fls
+Assignment_Report.log
+Assignment_Report.out
+Assignment_Report.synctex.gz
+Assignment_Rubric.pdf
